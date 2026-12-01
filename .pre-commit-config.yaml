@@ -25,7 +25,7 @@ repos:
       - id: detect-private-key
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.2
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -44,12 +44,12 @@ repos:
         require_serial: true
 
   - repo: https://github.com/crate-ci/typos
-    rev: v1.51.1
+    rev: v1.52.2
     hooks:
       - id: typos
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.38.2
+    rev: 0.39.0
     hooks:
       # Every persona file must match the persona schema.
       - id: check-jsonschema
@@ -79,19 +79,19 @@ repos:
         pass_filenames: false
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
       - id: zizmor
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.5
+    rev: 0.13.9
     hooks:
       - id: uv-lock
 
   # Local commit messages follow Conventional Commits too. On GitHub only the
   # PR title is enforced (PRs are squash-merged), see .github/workflows/pr-title.yml.
   - repo: https://github.com/compilerla/conventional-pre-commit
-    rev: v4.4.0
+    rev: v4.5.0
     hooks:
       - id: conventional-pre-commit
         stages: [commit-msg]
