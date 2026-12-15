@@ -96,6 +96,7 @@ include = [
   "/personas",
   "/probes",
   "/tests",
+  "/examples",
   "/LICENSE",
   "/LICENSE-DATA.md",
   "/NOTICE",
